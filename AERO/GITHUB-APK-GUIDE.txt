@@ -1,0 +1,27 @@
+AERO COMMAND v7 — GitHub Pages + Android APK
+
+IMPORTANT: Create the GitHub repository with this exact name: aero-command
+The Vite base path and PWA start_url/scope are configured for:
+https://YOUR-GITHUB-USERNAME.github.io/aero-command/
+
+1. Extract this ZIP.
+2. GitHub.com > sign in > New repository.
+3. Repository name: aero-command. Choose Public. Create repository.
+4. In the repository choose Add file > Upload files.
+5. Upload ALL CONTENTS inside the extracted folder, including the hidden .github folder.
+6. Commit changes to main.
+7. Open Settings > Pages. Set Source to GitHub Actions.
+8. Open Actions. Wait for “Build and deploy AERO COMMAND” to finish successfully.
+9. Your website URL is https://YOUR-GITHUB-USERNAME.github.io/aero-command/
+10. Open that URL on Android Chrome and test the PWA first.
+11. For APK packaging, open https://www.pwabuilder.com/ and enter the deployed HTTPS URL.
+12. Choose Package for stores > Android > Generate Package > Other Android.
+13. Enter app details. For personal testing, select a signed package if available and securely keep the generated signing key and passwords.
+14. Download the package ZIP, extract it, and install the APK on your Android device. Android may ask you to allow installation from that browser/file manager; only proceed if you trust the file and source.
+15. Follow PWABuilder's assetlinks.json instructions and host the file at /.well-known/assetlinks.json on your deployed site to remove the browser address bar in a Trusted Web Activity.
+
+Notes:
+- This is a PWA packaged as an Android Trusted Web Activity, not a fully native Android app.
+- GitHub Pages publishes the app publicly. Do not put passwords, API keys, private personal data, or secret credentials in this repository.
+- Do not lose the signing key. Future updates to the same Android app require the same key.
+- A GitHub Pages deploy can fail if npm run build reports TypeScript or dependency errors. Open Actions > failed run > build log to inspect the first error.
